@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mahmoud Aboelhassan - Professional Video Editor & Motion Designer with 4+ years of experience creating cinematic content">
+    <meta name="keywords" content="Video Editor, Motion Designer, Video Production, Cinematic Editing, After Effects">
+    <link rel="icon" type="image/png" href="icon.png">
+    <title>Mahmoud Aboelhassan | Professional Video Editor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="logo-letter">M</span>
+                <span class="logo-letter">A</span>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <div class="loader-percentage">0%</div>
+        </div>
+    </div>
+
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="bg-effects">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+        <div class="grain-overlay"></div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <span class="brand-text">MA</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link magnetic" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link magnetic" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link magnetic" href="#software">Software</a></li>
+                    <li class="nav-item"><a class="nav-link magnetic" href="#portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link magnetic" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link magnetic" href="#contact">Contact</a></li>
+                    <li class="nav-item theme-toggle-item">
+                        <button class="theme-toggle magnetic" id="themeToggle" aria-label="Toggle theme">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section full-screen">
+        <div class="hero-content">
+            <div class="hero-badge" data-aos="fade-down" data-aos-delay="200">
+                <span>Available for Projects</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line" data-aos="fade-up" data-aos-delay="300">Hi, I'm</span>
+                <span class="title-name" data-aos="fade-up" data-aos-delay="400">Mahmoud</span>
+                <span class="title-name highlight" data-aos="fade-up" data-aos-delay="500">Aboelhassan</span>
+            </h1>
+            <div class="hero-typed" data-aos="fade-up" data-aos-delay="600">
+                <span id="typed-text"></span>
+                <span class="typed-cursor">|</span>
+            </div>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="700">
+                <a href="#portfolio" class="btn btn-primary magnetic">
+                    <span>View Portfolio</span>
+                    <i class="fas fa-arrow-right ms-2"></i>
+                </a>
+                <a href="#contact" class="btn btn-outline magnetic">
+                    <span>Contact Me</span>
+                    <i class="fas fa-envelope ms-2"></i>
+                </a>
+            </div>
+            <div class="drive-link-wrapper" data-aos="fade-up" data-aos-delay="750">
+                <a href="https://drive.google.com/drive/folders/1f9e3rhev_48NosD_KF19fgjh27MCWQ5H" target="_blank" class="btn btn-outline magnetic drive-btn">
+                    <i class="fab fa-google-drive"></i>
+                    <span>My Projects Drive</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-visuals">
+            <div class="film-strip film-strip-left">
+                <div class="film-hole"></div>
+                <div class="film-hole"></div>
+                <div class="film-hole"></div>
+                <div class="film-hole"></div>
+                <div class="film-hole"></div>
+            </div>
+            <div class="film-strip film-strip-right">
+                <div class="film-hole"></div>
+                <div class="film-hole"></div>
+                <div class="film-hole"></div>
+                <div class="film-hole"></div>
+                <div class="film-hole"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Get to Know Me</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="title-decoration">
+                    <span></span>
+                    <i class="fas fa-film"></i>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+                    <div class="about-image-wrapper">
+                        <div class="about-image">
+                            <div class="image-placeholder">
+                                <img src="ma7moud.jpeg" alt="Mahmoud Aboelhassan">
+                                <i class="fas fa-user"></i>
+                                <span>Mahmoud Aboelhassan</span>
+                            </div>
+                        </div>
+                        <div class="floating-card card-1">
+                            <i class="fas fa-video"></i>
+                            <span>Video Editor</span>
+                        </div>
+                        <div class="floating-card card-2">
+                            <i class="fas fa-magic"></i>
+                            <span>Motion Designer</span>
+                        </div>
+                        <div class="floating-card card-3">
+                            <i class="fas fa-palette"></i>
+                            <span>Colorist</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+                    <div class="about-content">
+                        <h3 class="about-heading">Crafting Visual Stories That Captivate</h3>
+                        <p class="about-text">
+                            Hi, I'm Mahmoud Aboelhassan, a Professional Video Editor with over 4 years of experience creating impactful videos for brands, businesses, and content creators. I specialize in social media content, commercials, promotional videos, reels, shorts, and YouTube editing.
+                        </p>
+                        <p class="about-text">
+                            My goal is to turn ideas into visually engaging content that grabs attention and delivers results. I work with Adobe Premiere Pro, After Effects and CapCut to produce polished, high-quality videos with fast turnaround and clear communication.
+                        </p>
+                        <a href="#contact" class="btn btn-primary magnetic">
+                            <span>Let's Work Together</span>
+                            <i class="fas fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-row" data-aos="fade-up" data-aos-delay="400">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="stat-number" data-count="4">0</div>
+                    <div class="stat-label">Years Experience</div>
+                    <div class="stat-plus">+</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <div class="stat-number" data-count="300">0</div>
+                    <div class="stat-label">Projects Completed</div>
+                    <div class="stat-plus">+</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-number" data-count="100">0</div>
+                    <div class="stat-label">Happy Clients</div>
+                    <div class="stat-plus">+</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="stat-number" data-count="5">0</div>
+                    <div class="stat-label">Star Rating</div>
+                    <div class="stat-plus"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="software" class="software-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">My Toolbox</span>
+                <h2 class="section-title">Software & Skills</h2>
+                <div class="title-decoration">
+                    <span></span>
+                    <i class="fas fa-tools"></i>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="software-card tilt-card">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="software-icon">
+                                <div class="icon-wrapper premiere">
+                                    <i class="fas fa-video"></i>
+                                </div>
+                            </div>
+                            <h3 class="software-name">Adobe Premiere Pro</h3>
+                            <p class="software-desc">Professional video editing for film, TV, and web</p>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                            <span class="skill-percent">95%</span>
+                            <div class="skill-tags">
+                                <span>Editing</span>
+                                <span>Color Grading</span>
+                                <span>Audio</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="software-card tilt-card">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="software-icon">
+                                <div class="icon-wrapper aftereffects">
+                                    <i class="fas fa-magic"></i>
+                                </div>
+                            </div>
+                            <h3 class="software-name">Adobe After Effects</h3>
+                            <p class="software-desc">Motion graphics and visual effects</p>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                            <span class="skill-percent">90%</span>
+                            <div class="skill-tags">
+                                <span>Motion</span>
+                                <span>VFX</span>
+                                <span>Animation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="software-card tilt-card">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="software-icon">
+                                <div class="icon-wrapper capcut">
+                                    <i class="fas fa-cut"></i>
+                                </div>
+                            </div>
+                            <h3 class="software-name">CapCut</h3>
+                            <p class="software-desc">Fast editing for social media content</p>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="98"></div>
+                            </div>
+                            <span class="skill-percent">98%</span>
+                            <div class="skill-tags">
+                                <span>Reels</span>
+                                <span>Shorts</span>
+                                <span>TikTok</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">My Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="title-decoration">
+                    <span></span>
+                    <i class="fas fa-play-circle"></i>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="portfolio-filter" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="social">Social Media</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="motion">Motion Graphics</button>
+            </div>
+
+            <div class="portfolio-grid">
+
+                <div class="portfolio-item" data-category="social" data-aos="fade-up" data-aos-delay="100">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <i class="fab fa-cloudversify"></i>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="card-badge">Social Media</div>
+                        </div>
+                        <div class="card-info">
+                            <h4 class="project-title">Reel 1</h4>
+                            <p class="project-desc">1 reels</p>
+                        </div>
+                        <a href="https://player.cloudinary.com/embed/?cloud_name=szdh7dnv&public_id=Protofolio%2FVID-20260703-WA0036_a8tfv5" target="video_iframe" onclick="event.preventDefault(); openCloudinaryVideo(this.href);" class="video-link">
+                            <span class="sr-only">Watch Video</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="social" data-aos="fade-up" data-aos-delay="150">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <i class="fab fa-cloudversify"></i>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="card-badge">Social Media</div>
+                        </div>
+                        <div class="card-info">
+                            <h4 class="project-title">Reel 2</h4>
+                            <p class="project-desc">2 reels</p>
+                        </div>
+                        <a href="https://player.cloudinary.com/embed/?cloud_name=szdh7dnv&public_id=Protofolio%2Fvid_rw16wj" target="video_iframe" onclick="event.preventDefault(); openCloudinaryVideo(this.href);" class="video-link">
+                            <span class="sr-only">Watch Video</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="social" data-aos="fade-up" data-aos-delay="200">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <i class="fab fa-cloudversify"></i>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="card-badge">Social Media</div>
+                        </div>
+                        <div class="card-info">
+                            <h4 class="project-title">Reel 3</h4>
+                            <p class="project-desc">3 reels</p>
+                        </div>
+                        <a href="https://player.cloudinary.com/embed/?cloud_name=szdh7dnv&public_id=Protofolio%2FVID-20260624-WA0021_ggwy2c" target="video_iframe" onclick="event.preventDefault(); openCloudinaryVideo(this.href);" class="video-link">
+                            <span class="sr-only">Watch Video</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="social" data-aos="fade-up" data-aos-delay="250">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <i class="fab fa-cloudversify"></i>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="card-badge">Social Media</div>
+                        </div>
+                        <div class="card-info">
+                            <h4 class="project-title">Reel 4</h4>
+                            <p class="project-desc">4 reels</p>
+                        </div>
+                        <a href="https://player.cloudinary.com/embed/?cloud_name=szdh7dnv&public_id=Protofolio%2FVID-20260524-WA0017_zkttyz" target="video_iframe" onclick="event.preventDefault(); openCloudinaryVideo(this.href);" class="video-link">
+                            <span class="sr-only">Watch Video</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="social" data-aos="fade-up" data-aos-delay="300">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <i class="fab fa-cloudversify"></i>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="card-badge">Social Media</div>
+                        </div>
+                        <div class="card-info">
+                            <h4 class="project-title">Reel 5</h4>
+                            <p class="project-desc">5 reels</p>
+                        </div>
+                        <a href="https://player.cloudinary.com/embed/?cloud_name=szdh7dnv&public_id=Protofolio%2Fp7_kmw9sc" target="video_iframe" onclick="event.preventDefault(); openCloudinaryVideo(this.href);" class="video-link">
+                            <span class="sr-only">Watch Video</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="commercial" data-aos="fade-up" data-aos-delay="350">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <i class="fab fa-cloudversify"></i>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="card-badge">Commercial</div>
+                        </div>
+                        <div class="card-info">
+                            <h4 class="project-title">Commercial</h4>
+                            <p class="project-desc">commercial</p>
+                        </div>
+                        <a href="https://player.cloudinary.com/embed/?cloud_name=szdh7dnv&public_id=8_ulitp3" target="video_iframe" onclick="event.preventDefault(); openCloudinaryVideo(this.href);" class="video-link">
+                            <span class="sr-only">Watch Video</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="motion" data-aos="fade-up" data-aos-delay="450">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <i class="fab fa-cloudversify"></i>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="card-badge">Motion Graphics</div>
+                        </div>
+                        <div class="card-info">
+                            <h4 class="project-title">Motion 1</h4>
+                            <p class="project-desc">1 Motion</p>
+                        </div>
+                        <a href="https://player.cloudinary.com/embed/?cloud_name=szdh7dnv&public_id=Protofolio%2FMotion%2FMotion_kwomef" target="video_iframe" onclick="event.preventDefault(); openCloudinaryVideo(this.href);" class="video-link">
+                            <span class="sr-only">Watch Video</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="motion" data-aos="fade-up" data-aos-delay="500">
+                    <div class="portfolio-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <i class="fab fa-cloudversify"></i>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="play-btn">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                            </div>
+                            <div class="card-badge">Motion Graphics</div>
+                        </div>
+                        <div class="card-info">
+                            <h4 class="project-title">Motion 2</h4>
+                            <p class="project-desc">2 Motion</p>
+                        </div>
+                        <a href="https://player.cloudinary.com/embed/?cloud_name=szdh7dnv&public_id=Protofolio%2FMotion%2Fmatrex_2_fqqyst" target="video_iframe" onclick="event.preventDefault(); openCloudinaryVideo(this.href);" class="video-link">
+                            <span class="sr-only">Watch Video</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="portfolio-cta" data-aos="fade-up">
+                <p>Want to see more of my work?</p>
+                <a href="#contact" class="btn btn-primary magnetic">
+                    <span>Contact for Full Portfolio</span>
+                    <i class="fas fa-arrow-right ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">What I Offer</span>
+                <h2 class="section-title">My Services</h2>
+                <div class="title-decoration">
+                    <span></span>
+                    <i class="fas fa-cog"></i>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3 class="service-title">Social Media Editing</h3>
+                    <p class="service-desc">Engaging content optimized for all social platforms</p>
+                    <ul class="service-features">
+                        <li>Instagram Reels</li>
+                        <li>TikTok Videos</li>
+                        <li>Facebook Content</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3 class="service-title">Reels & Shorts</h3>
+                    <p class="service-desc">Quick, eye-catching vertical video content</p>
+                    <ul class="service-features">
+                        <li>Trending Effects</li>
+                        <li>Fast Turnaround</li>
+                        <li>High Engagement</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-tv"></i>
+                    </div>
+                    <h3 class="service-title">Commercials</h3>
+                    <p class="service-desc">Professional advertisement videos</p>
+                    <ul class="service-features">
+                        <li>Brand Storytelling</li>
+                        <li>Product Highlights</li>
+                        <li>Call-to-Action</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <h3 class="service-title">YouTube Videos</h3>
+                    <p class="service-desc">Full production for YouTube channels</p>
+                    <ul class="service-features">
+                        <li>Video Editing</li>
+                        <li>Thumbnails</li>
+                        <li>Channel Branding</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3 class="service-title">Promotional Videos</h3>
+                    <p class="service-desc">Marketing videos that convert</p>
+                    <ul class="service-features">
+                        <li>Event Promos</li>
+                        <li>Launch Videos</li>
+                        <li>Sales Content</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="service-icon">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <h3 class="service-title">Motion Graphics</h3>
+                    <p class="service-desc">Animated graphics and visual effects</p>
+                    <ul class="service-features">
+                        <li>Logo Animation</li>
+                        <li>Lower Thirds</li>
+                        <li>Transitions</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="700">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="service-title">Color Correction</h3>
+                    <p class="service-desc">Professional color grading services</p>
+                    <ul class="service-features">
+                        <li>Color Grading</li>
+                        <li>LUT Application</li>
+                        <li>Cinematic Look</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="800">
+                    <div class="service-icon">
+                        <i class="fas fa-volume-up"></i>
+                    </div>
+                    <h3 class="service-title">Audio Mixing</h3>
+                    <p class="service-desc">Professional audio post-production</p>
+                    <ul class="service-features">
+                        <li>Sound Design</li>
+                        <li>Music Sync</li>
+                        <li>Voice Over</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-me" class="why-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Why Work With Me</span>
+                <h2 class="section-title">The Process</h2>
+                <div class="title-decoration">
+                    <span></span>
+                    <i class="fas fa-check-circle"></i>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <span>01</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Fast Delivery</h3>
+                        <p>Quick turnaround without compromising quality. Your projects delivered on time.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <span>02</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>High Quality</h3>
+                        <p>Premium production values in every project with cinematic color grading.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <span>03</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Creative Editing</h3>
+                        <p>Unique approaches to make your content stand out from the crowd.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <span>04</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Unlimited Revisions</h3>
+                        <p>Until you're 100% satisfied with the result. Your vision matters.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <span>05</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Clear Communication</h3>
+                        <p>Regular updates and fast responses throughout the project.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <span>06</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Client Satisfaction</h3>
+                        <p>Your success is my priority. Building long-term relationships.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+                <div class="title-decoration">
+                    <span></span>
+                    <i class="fas fa-envelope"></i>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-content">
+                        <h3 class="contact-heading">Let's Create Something Amazing Together</h3>
+                        <p class="contact-desc">Ready to bring your vision to life? I'm here to help you create stunning video content that stands out.</p>
+
+                        <div class="contact-methods">
+                            <a href="https://wa.me/201234567890" class="contact-method magnetic" data-aos="fade-up" data-aos-delay="300" target="_blank">
+                                <div class="method-icon whatsapp">
+                                    <i class="fab fa-whatsapp"></i>
+                                </div>
+                                <div class="method-info">
+                                    <h5>WhatsApp</h5>
+                                    <span>Message me directly</span>
+                                </div>
+                            </a>
+
+                            <a href="mailto:mfeetouh@gmail.com" class="contact-method magnetic" data-aos="fade-up" data-aos-delay="400">
+                                <div class="method-icon email">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="method-info">
+                                    <h5>Email</h5>
+                                    <span>mfeetouh@gmail.com</span>
+                                </div>
+                            </a>
+                        </div>
+
+                        <h4 class="social-heading" data-aos="fade-up" data-aos-delay="500">Follow Me</h4>
+
+                        <div class="social-links" data-aos="fade-up" data-aos-delay="600">
+                            <a href="https://www.facebook.com/share/1BPFYddAx4/" target="_blank" class="social-link magnetic facebook">
+                                <i class="fab fa-facebook-f"></i>
+                                <span>Facebook</span>
+                            </a>
+                            <a href="https://www.instagram.com/mahmoud.h.feetouh?igsh=MXFwMG52czM2aHNhZQ==" target="_blank" class="social-link magnetic instagram">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="https://www.tiktok.com/@mahmoudfeetouh?_r=1&_t=ZS-97hyp4jJeKY" target="_blank" class="social-link magnetic tiktok">
+                                <i class="fab fa-tiktok"></i>
+                                <span>TikTok</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">MA</span>
+                    <p>Creating visual stories that captivate and inspire.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#services">Services</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mahmoud Aboelhassan. All rights reserved.</p>
+                <p>Crafted with by <a href="https://wa.me/201125296350" target="_blank" class="gradient-text">Mohamed Ahmed Ezzat</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#home" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+
+    <div id="cloudinaryModal" class="cloudinary-modal-overlay">
+        <div class="cloudinary-modal-box">
+            <button class="cloudinary-close-btn" id="closeModalBtn">
+                <i class="fas fa-times"></i>
+            </button>
+            <iframe id="cloudinaryIframe" src="" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+</body>
+</html>
